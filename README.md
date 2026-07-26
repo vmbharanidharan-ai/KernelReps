@@ -1,7 +1,5 @@
 # KernelReps
 
-A small, honest way to upgrade "I've run PyTorch on a GPU" to "I've written and benchmarked a custom GPU kernel."
-
 This repo implements one real fusion opportunity from transformer training — **bias-add + GELU + dropout** — as a single fused Triton kernel with a working backward pass, benchmarks it against naive PyTorch, and reimplements the same op in raw CUDA C++ via `torch.utils.cpp_extension`.
 
 ## Why this op
